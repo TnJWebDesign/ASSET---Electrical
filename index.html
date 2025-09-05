@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightSpark Electrical | Professional Electrician Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom CSS for animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+        .delay-4 { animation-delay: 0.8s; }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-bolt text-yellow-500 text-3xl mr-2"></i>
+                <a href="#" class="text-2xl font-bold text-gray-800">Bright<span class="text-yellow-500">Spark</span></a>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-800 hover:text-yellow-500 font-medium">Home</a>
+                <a href="#services" class="text-gray-800 hover:text-yellow-500 font-medium">Services</a>
+                <a href="#about" class="text-gray-800 hover:text-yellow-500 font-medium">About</a>
+                <a href="#testimonials" class="text-gray-800 hover:text-yellow-500 font-medium">Testimonials</a>
+                <a href="#contact" class="text-gray-800 hover:text-yellow-500 font-medium">Contact</a>
+            </nav>
+            
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-gray-800 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-4 px-4 shadow-lg">
+            <a href="#home" class="block py-2 text-gray-800 hover:text-yellow-500">Home</a>
+            <a href="#services" class="block py-2 text-gray-800 hover:text-yellow-500">Services</a>
+            <a href="#about" class="block py-2 text-gray-800 hover:text-yellow-500">About</a>
+            <a href="#testimonials" class="block py-2 text-gray-800 hover:text-yellow-500">Testimonials</a>
+            <a href="#contact" class="block py-2 text-gray-800 hover:text-yellow-500">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-gray-900 to-gray-700 text-white py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 fade-in">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Professional Electrical Services</h1>
+                <p class="text-xl mb-8 text-gray-300">24/7 emergency electrical repairs, installations, and maintenance for homes and businesses.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-6 rounded-lg text-center transition duration-300">Get a Free Quote</a>
+                    <a href="tel:+1234567890" class="border-2 border-white hover:bg-white hover:text-gray-900 text-white font-bold py-3 px-6 rounded-lg text-center transition duration-300">
+                        <i class="fas fa-phone mr-2"></i> (123) 456-7890
+                    </a>
+                </div>
+                <div class="mt-8 flex items-center">
+                    <div class="flex -space-x-2">
+                        <img class="w-10 h-10 rounded-full border-2 border-white" src="https://randomuser.me/api/portraits/women/12.jpg" alt="Customer">
+                        <img class="w-10 h-10 rounded-full border-2 border-white" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+                        <img class="w-10 h-10 rounded-full border-2 border-white" src="https://randomuser.me/api/portraits/women/45.jpg" alt="Customer">
+                    </div>
+                    <div class="ml-4">
+                        <p class="text-yellow-400 font-semibold">Trusted by 500+ clients</p>
+                        <div class="flex">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <span class="ml-2 text-white">5.0 (120 reviews)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 fade-in delay-1">
+                <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Electrician at work" class="rounded-lg shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300 fade-in delay-1">
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-clock text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">24/7 Emergency Service</h3>
+                    <p class="text-gray-600">Available round the clock for urgent electrical issues that can't wait.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300 fade-in delay-2">
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-shield-alt text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Licensed & Insured</h3>
+                    <p class="text-gray-600">Fully certified professionals with comprehensive insurance coverage.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300 fade-in delay-3">
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-dollar-sign text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Fair Pricing</h3>
+                    <p class="text-gray-600">Transparent pricing with no hidden fees or surprise charges.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-3xl font-bold mb-4">Our Electrical Services</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Comprehensive electrical solutions for residential, commercial, and industrial clients.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in delay-1">
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-home text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Residential Wiring</h3>
+                    <p class="text-gray-600 mb-4">Complete home wiring solutions including new construction, renovations, and upgrades to meet modern electrical demands.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Circuit breaker installation</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Outlet and switch upgrades</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Whole house rewiring</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-yellow-500 font-semibold hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in delay-2">
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-building text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Commercial Electrical</h3>
+                    <p class="text-gray-600 mb-4">Professional electrical services for businesses, offices, and retail spaces to ensure safety and efficiency.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Lighting system installation</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Electrical panel upgrades</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Energy efficiency audits</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-yellow-500 font-semibold hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in delay-3">
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-lightbulb text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Lighting Solutions</h3>
+                    <p class="text-gray-600 mb-4">Modern lighting installations including LED retrofits, outdoor lighting, and smart home lighting systems.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>LED lighting upgrades</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Landscape lighting</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Smart lighting controls</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-yellow-500 font-semibold hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in delay-1">
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-plug text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Electrical Repairs</h3>
+                    <p class="text-gray-600 mb-4">Prompt and reliable repair services for all types of electrical issues in homes and businesses.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Circuit troubleshooting</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Outlet and switch repairs</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Flickering lights fix</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-yellow-500 font-semibold hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in delay-2">
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-solar-panel text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Solar Panel Installation</h3>
+                    <p class="text-gray-600 mb-4">Professional solar panel installation and integration with your existing electrical system.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Residential solar systems</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Commercial solar solutions</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Battery storage systems</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-yellow-500 font-semibold hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in delay-3">
+                    <div class="text-yellow-500 mb-4">
+                        <i class="fas fa-tools text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Electrical Maintenance</h3>
+                    <p class="text-gray-600 mb-4">Preventative maintenance programs to keep your electrical systems running safely and efficiently.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Annual safety inspections</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Panel cleaning and maintenance</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-yellow-500 mr-2"></i>
+                            <span>Load testing</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-yellow-500 font-semibold hover:text-yellow-600">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10 fade-in">
+                    <h2 class="text-3xl font-bold mb-6">About BrightSpark Electrical</h2>
+                    <p class="text-gray-600 mb-4">Founded in 2010, BrightSpark Electrical has been providing top-quality electrical services to residential and commercial clients throughout the region. Our team of licensed electricians brings decades of combined experience to every project.</p>
+                    <p class="text-gray-600 mb-6">We pride ourselves on our commitment to safety, quality workmanship, and exceptional customer service. Whether it's a simple repair or a complex installation, we treat every job with the same level of professionalism and attention to detail.</p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <p class="text-3xl font-bold text-yellow-500">12+</p>
+                            <p class="text-gray-600">Years Experience</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <p class="text-3xl font-bold text-yellow-500">500+</p>
+                            <p class="text-gray-600">Happy Clients</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <p class="text-3xl font-bold text-yellow-500">24/7</p>
+                            <p class="text-gray-600">Emergency Service</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <p class="text-3xl font-bold text-yellow-500">100%</p>
+                            <p class="text-gray-600">Satisfaction Guarantee</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-6 rounded-lg inline-block transition duration-300">Contact Us</a>
+                </div>
+                
+                <div class="md:w-1/2 fade-in delay-1">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1605152276897-4f618f831968?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Electrician team" class="rounded-lg shadow-lg w-full">
+                        <div class="absolute -bottom-6 -right-6 bg-yellow-500 p-4 rounded-lg shadow-lg hidden md:block">
+                            <p class="text-white font-bold text-xl">Licensed & Insured</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-3xl font-bold mb-4">What Our Clients Say</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Don't just take our word for it - hear from some of our satisfied customers.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm fade-in delay-1">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"BrightSpark came to our rescue when our circuit breaker kept tripping. They diagnosed and fixed the issue quickly and professionally. Will definitely use them again!"</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Sarah J." class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <p class="font-bold">Sarah Johnson</p>
+                            <p class="text-gray-500 text-sm">Homeowner</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm fade-in delay-2">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"We hired BrightSpark to rewire our entire office building. They completed the project on time and under budget with minimal disruption to our business operations."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Michael T." class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <p class="font-bold">Michael Thompson</p>
+                            <p class="text-gray-500 text-sm">Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm fade-in delay-3">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"The team installed solar panels on our home and did an excellent job. They were knowledgeable, courteous, and cleaned up perfectly after the installation."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Lisa M." class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <p class="font-bold">Lisa Martinez</p>
+                            <p class="text-gray-500 text-sm">Homeowner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-r from-gray-900 to-gray-700 text-white">
+        <div class="container mx-auto px-4 text-center fade-in">
+            <h2 class="text-3xl font-bold mb-6">Need an Electrician?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto text-gray-300">Whether it's an emergency repair or a planned installation, we're here to help with all your electrical needs.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="tel:+1234567890" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300">
+                    <i class="fas fa-phone mr-2"></i> Call Now
+                </a>
+                <a href="#contact" class="border-2 border-white hover:bg-white hover:text-gray-900 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                    <i class="fas fa-envelope mr-2"></i> Send Message
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10 fade-in">
+                    <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+                    <p class="text-gray-600 mb-8">Have questions about our services or need to schedule an appointment? Fill out the form and we'll get back to you as soon as possible.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="text-yellow-500 mr-4 mt-1">
+                                <i class="fas fa-map-marker-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Our Location</h3>
+                                <p class="text-gray-600">123 Electric Avenue, Suite 100<br>Cityville, ST 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-yellow-500 mr-4 mt-1">
+                                <i class="fas fa-phone-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Phone Number</h3>
+                                <p class="text-gray-600">(123) 456-7890<br>24/7 Emergency Service</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-yellow-500 mr-4 mt-1">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Email Address</h3>
+                                <p class="text-gray-600">info@brightspark.com<br>quotes@brightspark.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-yellow-500 mr-4 mt-1">
+                                <i class="fas fa-clock text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Business Hours</h3>
+                                <p class="text-gray-600">Monday - Friday: 8am - 6pm<br>Saturday: 9am - 4pm<br>Sunday: Emergency only</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 fade-in delay-1">
+                    <form class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:border-transparent" placeholder="Your name">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:border-transparent" placeholder="Your email">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="phone" class="block text-gray-700 font-medium mb-2">Phone</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:border-transparent" placeholder="Your phone number">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="service" class="block text-gray-700 font-medium mb-2">Service Needed</label>
+                            <select id="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:border-transparent">
+                                <option value="">Select a service</option>
+                                <option value="residential">Residential Wiring</option>
+                                <option value="commercial">Commercial Electrical</option>
+                                <option value="lighting">Lighting Solutions</option>
+                                <option value="repairs">Electrical Repairs</option>
+                                <option value="solar">Solar Panel Installation</option>
+                                <option value="maintenance">Electrical Maintenance</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:border-transparent" placeholder="Tell us about your project"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-bolt text-yellow-500 text-3xl mr-2"></i>
+                        <span class="text-2xl font-bold">Bright<span class="text-yellow-500">Spark</span></span>
+                    </div>
+                    <p class="text-gray-400 mb-4">Professional electrical services for homes and businesses.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-yellow-500">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-yellow-500">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-yellow-500">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-yellow-500">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-yellow-500">Home</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-yellow-500">Services</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-yellow-500">About Us</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-yellow-500">Testimonials</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-yellow-500">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-500">Residential Wiring</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-500">Commercial Electrical</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-500">Lighting Solutions</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-500">Electrical Repairs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-500">Solar Panel Installation</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Contact Info</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-yellow-500 mr-2 mt-1"></i>
+                            <span class="text-gray-400">123 Electric Avenue, Cityville, ST 12345</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-yellow-500 mr-2"></i>
+                            <span class="text-gray-400">(123) 456-7890</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-yellow-500 mr-2"></i>
+                            <span class="text-gray-400">info@brightspark.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 BrightSpark Electrical. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+        
+        // Animation on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.fade-in');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.2;
+                
+                if(elementPosition < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+        
+        // Run once on page load
+        window.addEventListener('load', animateOnScroll);
+        
+        // Run on scroll
+        window.addEventListener('scroll', animateOnScroll);
+        
+        // Form submission
+        const form = document.querySelector('form');
+        if(form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Here you would typically send the form data to a server
+                // For demonstration, we'll just show an alert
+                alert('Thank you for your message! We will contact you soon.');
+                form.reset();
+            });
+        }
+    </script>
+</body>
+</html>
